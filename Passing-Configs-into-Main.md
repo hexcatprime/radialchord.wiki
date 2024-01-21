@@ -4,3 +4,6 @@ So the current plan is to create a table in toml with string variables represent
 We'll see how this works out, If I experience performance issues doing it this way I may return to my original implementation
 
 Arrays are also something to look into, but I don't really know the difference between a table and an array in TOML land.
+
+> [!NOTE]
+> I decided to go back to my original plan. It's more tedious to type everything out, but it makes de-serializing the data much simpler. Instead of implementing some logic to comb through the string, we de-serialize the toml and convert it to either a vector or a map. A vector might be simpler to deal with, as far as I know I can't iterate over keys in a map the same way I can in a vector.
