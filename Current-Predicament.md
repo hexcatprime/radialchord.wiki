@@ -6,3 +6,6 @@ In a previous wiki post, I elected to use chars over Strings in my implementatio
 I suspect it's an issue with how I'm structuring my toml file. I like the tables because I think it'll let me programmatically assign Chords to Zones, but it complicates things. If I were limiting the amount of Chords and amount of Notes in a Chord, I would hard code the values or even make a struct to support everything. Right now, I'm depending entirely on the generated map for structure.
 
 There is hope, Once I eventually deserialize the values as Keys, I will be able to iterate over the map and assign the values dynamically.
+
+## Move on
+I think I need to drop the dynamic approach for now and save it for a future release. swapping the keybinds around isn't an issue, just the open endedness is a problem. I don't even have the means to support the spiraling behavior that would implement it.
