@@ -10,4 +10,5 @@ Welcome to the radialchord wiki!
 7. [X] Effective trigger for printing prepared Notes
 
 ~~Will not be attempting spiral implementation of Zones this cycle~~ 20240128
+
 Attempting spiral implementations because selecting 1 note from 8 is unreliable. decreasing the size and implementing spiraling should make note selection less error prone.
